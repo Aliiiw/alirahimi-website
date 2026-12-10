@@ -19,9 +19,9 @@ export interface HeroContent {
 
 export const heroContent: HeroContent = {
     name: "Ali Rahimi",
-    title: "Android Software Engineer | Kotlin & Jetpack Compose",
-    description: "Android Software Engineer with 4+ years of experience building and modernizing production applications across fintech and consumer products. I specialize in Kotlin, Jetpack Compose, and modular architecture to deliver reliable, maintainable applications, modernize legacy codebases, and enable faster, safer releases.",
-    location: "Based in France • Open to relocation",
+    title: "Android Software Engineer | Kotlin, Jetpack Compose & KMP",
+    description: "Android Software Engineer with 4+ years of experience building and modernizing production mobile applications across high-scale fintech (~5M users) and consumer e-commerce. Proven track record migrating legacy codebases to modern architectures, stabilizing high-traffic apps, and owning products from initial architecture to Google Play launch.",
+    location: "Based in France • Open to relocation • Available full-time",
     avatarAlt: "Ali Rahimi profile picture",
     ctaButtons: [
         {

@@ -22,7 +22,10 @@ export const technicalExpertiseContent: TechnicalExpertiseContent = {
       skills: [
         { name: "Kotlin", proficiency: 90, years: 4, icon: "kotlin" },
         { name: "Java", proficiency: 80, years: 4, icon: "java" },
-        { name: "Kotlin Multiplatform (KMP)", proficiency: 65, years: 1, icon: "kotlin" },
+        { name: "Kotlin Multiplatform (KMP)", proficiency: 75, years: 1, icon: "kotlin" },
+        { name: "Compose Multiplatform", proficiency: 70, years: 1, icon: "material" },
+        { name: "SwiftUI", proficiency: 60, years: 1, icon: "swift" },
+        { name: "Flutter", proficiency: 55, years: 1, icon: "soft-skill" },
       ],
     },
 
