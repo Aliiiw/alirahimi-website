@@ -22,6 +22,7 @@ describe('Home Page', () => {
     
     expect(screen.getByTestId('hero-section')).toBeInTheDocument()
     expect(screen.getByTestId('featured-projects-section')).toBeInTheDocument()
+    expect(screen.getByTestId('open-source-projects-section')).toBeInTheDocument()
     expect(screen.getByTestId('technical-expertise-section')).toBeInTheDocument()
     expect(screen.getByTestId('professional-journey-section')).toBeInTheDocument()
     expect(screen.getByTestId('contact-section')).toBeInTheDocument()

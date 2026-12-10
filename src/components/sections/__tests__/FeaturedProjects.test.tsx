@@ -258,4 +258,22 @@ describe("FeaturedProjects", () => {
       expect(grid).toHaveClass("grid-cols-1", "md:grid-cols-2", "lg:grid-cols-2");
     });
   });
-}); 
+
+  describe("Custom section props", () => {
+    it("renders custom title, subtitle, and section id", () => {
+      const { container } = render(
+        <FeaturedProjects
+          projects={mockProjects}
+          title="Open Source & Side Projects"
+          subtitle="Public repositories"
+          sectionId="open-source"
+        />
+      );
+
+      expect(screen.getByRole("region", { name: "Open Source & Side Projects" })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent("Open Source & Side Projects");
+      expect(screen.getByText("Public repositories")).toBeInTheDocument();
+      expect(container.querySelector("section#open-source")).toBeInTheDocument();
+    });
+  });
+});

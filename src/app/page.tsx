@@ -20,6 +20,14 @@ export default async function Home() {
 
       <FeaturedProjects projects={projectsContent.featured} />
 
+      <FeaturedProjects
+        projects={projectsContent.openSource}
+        title="Open Source & Side Projects"
+        subtitle="Public repositories and open-source contributions on GitHub."
+        sectionId="open-source"
+        alternateBackground
+      />
+
       <BlogPreviewSection posts={posts} />
 
       <ContactSection {...contactContent} />

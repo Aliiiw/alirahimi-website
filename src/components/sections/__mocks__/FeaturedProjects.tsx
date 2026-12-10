@@ -5,16 +5,27 @@ export interface FeaturedProjectsProps {
     title: string;
     description: string;
     technologies: string[];
+    githubUrl?: string;
+    liveUrl?: string;
   }>;
+  title?: string;
+  subtitle?: string;
+  sectionId?: string;
+  alternateBackground?: boolean;
 }
 
-export function FeaturedProjects({ projects }: FeaturedProjectsProps) {
+export function FeaturedProjects({
+  projects,
+  title = 'Featured Projects',
+  sectionId = 'projects',
+}: FeaturedProjectsProps) {
+  const prefix = sectionId === 'projects' ? 'featured-projects' : `${sectionId}-projects`;
   return (
-    <section data-testid="featured-projects-section">
-      <h2 data-testid="featured-projects-title">Featured Projects</h2>
-      <div data-testid="featured-projects-grid">
+    <section data-testid={`${prefix}-section`}>
+      <h2 data-testid={`${prefix}-title`}>{title}</h2>
+      <div data-testid={`${prefix}-grid`}>
         {projects?.map((project, index) => (
-          <div key={index} data-testid={`project-card-${index}`}>
+          <div key={index} data-testid={`${prefix === 'featured-projects' ? 'project' : prefix}-card-${index}`}>
             <h3 data-testid={`project-title-${index}`}>{project.title}</h3>
             <p data-testid={`project-description-${index}`}>{project.description}</p>
             <div data-testid={`project-technologies-${index}`}>
@@ -25,4 +36,4 @@ export function FeaturedProjects({ projects }: FeaturedProjectsProps) {
       </div>
     </section>
   );
-} 
+}

@@ -80,4 +80,29 @@ describe('ProjectCard', () => {
       expect(badgesContainer).toBeInTheDocument();
     });
   });
-}); 
+
+  describe('Project Links', () => {
+    it('does not render links when no URLs are provided', () => {
+      render(<ProjectCard {...defaultProps} />);
+      expect(screen.queryByTestId('project-links')).not.toBeInTheDocument();
+    });
+
+    it('renders GitHub and live links opening in a new tab', () => {
+      render(
+        <ProjectCard
+          {...defaultProps}
+          githubUrl="https://github.com/Aliiiw/repo"
+          liveUrl="https://example.com"
+        />
+      );
+
+      const source = screen.getByRole('link', { name: 'Jahat source code on GitHub' });
+      expect(source).toHaveAttribute('href', 'https://github.com/Aliiiw/repo');
+      expect(source).toHaveAttribute('target', '_blank');
+      expect(source).toHaveAttribute('rel', 'noopener noreferrer');
+
+      const live = screen.getByRole('link', { name: 'Jahat live demo' });
+      expect(live).toHaveAttribute('href', 'https://example.com');
+    });
+  });
+});

@@ -8,6 +8,10 @@ import { type Project } from '@/content';
 
 export interface FeaturedProjectsProps {
   projects?: Project[];
+  title?: string;
+  sectionId?: string;
+  subtitle?: string;
+  alternateBackground?: boolean;
 }
 
 function getGridClasses(projectCount: number): string {
@@ -20,7 +24,13 @@ function getGridClasses(projectCount: number): string {
   return `${baseClasses} lg:grid-cols-2`;
 }
 
-export function FeaturedProjects({ projects }: FeaturedProjectsProps) {
+export function FeaturedProjects({
+  projects,
+  title = "Featured Projects",
+  sectionId = "projects",
+  subtitle,
+  alternateBackground = false,
+}: FeaturedProjectsProps) {
   const [showAllProjects, setShowAllProjects] = useState(false);
   const projectCount = projects?.length || 0;
   const gridClasses = getGridClasses(projectCount);
@@ -31,17 +41,22 @@ export function FeaturedProjects({ projects }: FeaturedProjectsProps) {
 
   return (
     <section
-      id="projects"
-      className="py-20 bg-[#ffffff] dark:bg-[#0d1117]"
-      aria-label="Featured Projects"
+      id={sectionId}
+      className={alternateBackground ? "py-20 bg-[#f6f8fa] dark:bg-[#161b22]" : "py-20 bg-[#ffffff] dark:bg-[#0d1117]"}
+      aria-label={title}
     >
       <div 
         className="max-w-6xl mx-auto px-4"
         data-testid="featured-projects-container"
       >
         <h2 className="font-mono text-[2rem] md:text-[2.5rem] font-semibold text-[#24292f] dark:text-[#f0f6fc]">
-          Featured Projects
+          {title}
         </h2>
+        {subtitle && (
+          <p className="mt-3 font-sans text-base text-[#57606a] dark:text-[#8b949e]">
+            {subtitle}
+          </p>
+        )}
         
         {!showAllProjects ? (
           <motion.div 
@@ -58,6 +73,8 @@ export function FeaturedProjects({ projects }: FeaturedProjectsProps) {
                 title={project.title}
                 description={project.description}
                 technologies={project.technologies}
+                githubUrl={project.githubUrl}
+                liveUrl={project.liveUrl}
               />
             ))}
           </motion.div>
@@ -75,6 +92,8 @@ export function FeaturedProjects({ projects }: FeaturedProjectsProps) {
                 title={project.title}
                 description={project.description}
                 technologies={project.technologies}
+                githubUrl={project.githubUrl}
+                liveUrl={project.liveUrl}
               />
             ))}
           </motion.div>

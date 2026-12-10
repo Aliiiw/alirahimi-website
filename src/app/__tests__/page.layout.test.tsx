@@ -35,6 +35,7 @@ describe('Home Page Layout', () => {
       'professional-journey-section',
       'technical-expertise-section',
       'featured-projects-section',
+      'open-source-projects-section',
       'blog-preview-section',
       'contact-section'
     ]

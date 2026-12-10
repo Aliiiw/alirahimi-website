@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, HTMLMotionProps } from 'framer-motion';
+import { Github, ExternalLink } from 'lucide-react';
 import { cn, projectCardVariants, techBadgeVariants } from '@/lib';
 import { Project } from '@/content';
 
@@ -10,6 +11,8 @@ export function ProjectCard({
   title, 
   description, 
   technologies,
+  githubUrl,
+  liveUrl,
   className, 
   ...props 
 }: ProjectCardProps) {
@@ -61,6 +64,35 @@ export function ProjectCard({
               </motion.span>
             ))}
           </motion.div>
+        )}
+
+        {(githubUrl || liveUrl) && (
+          <div className="flex flex-wrap gap-4 mt-4" data-testid="project-links">
+            {githubUrl && (
+              <a
+                href={githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${title} source code on GitHub`}
+                className="inline-flex items-center gap-1.5 font-mono text-sm text-accent hover:underline"
+              >
+                <Github className="w-4 h-4" aria-hidden="true" />
+                Source
+              </a>
+            )}
+            {liveUrl && (
+              <a
+                href={liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${title} live demo`}
+                className="inline-flex items-center gap-1.5 font-mono text-sm text-accent hover:underline"
+              >
+                <ExternalLink className="w-4 h-4" aria-hidden="true" />
+                Live
+              </a>
+            )}
+          </div>
         )}
       </div>
     </motion.div>
