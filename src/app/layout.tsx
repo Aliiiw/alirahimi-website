@@ -15,9 +15,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Ali Rahimi - Android Software Engineer | Kotlin, Jetpack Compose & KMP",
-  description: "Professional portfolio of Ali Rahimi, an Android Software Engineer specializing in Kotlin, Jetpack Compose, Kotlin Multiplatform, Clean Architecture, legacy modernization, and reliable production Android apps.",
-  keywords: "Ali Rahimi, Android Software Engineer, Android Developer, Kotlin, Jetpack Compose, Kotlin Multiplatform, KMP, Compose Multiplatform, Clean Architecture, Modular Architecture, MVVM, MVI, Mobile Apps, France",
+  title: "Ali Rahimi - Android & KMP Software Engineer | Kotlin, Jetpack Compose & Cloud",
+  description: "Portfolio of Ali Rahimi, Android & Kotlin Multiplatform (KMP) Software Engineer (4+ years, ~5M fintech scale, 0 to Google Play in 4 months) & EPITECH Strasbourg M.Sc. Cloud student — available for Alternance, Full-Time, and Freelance projects.",
+  keywords: "Ali Rahimi, Android Software Engineer, Android Developer, Kotlin, Jetpack Compose, Kotlin Multiplatform, KMP, Compose Multiplatform, Clean Architecture, MVVM, MVI, Ktor, FastAPI, Docker, Kubernetes, EPITECH Strasbourg, Alternance, Freelance Mobile, France",
   authors: [{ name: "Ali Rahimi" }],
   creator: "Ali Rahimi",
   publisher: "Ali Rahimi",
@@ -31,17 +31,26 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   openGraph: {
-    title: "Ali Rahimi - Android Software Engineer | Kotlin, Jetpack Compose & KMP",
-    description: "Professional portfolio of Ali Rahimi, an Android Software Engineer specializing in Kotlin, Jetpack Compose, Kotlin Multiplatform, and reliable production Android apps.",
+    title: "Ali Rahimi - Android & KMP Software Engineer | Kotlin, Jetpack Compose & Cloud",
+    description: "Android & KMP Software Engineer (4+ years, ~5M users fintech scale, 0 to Google Play in 4 months). Available for Alternance (EPITECH MSc Cloud), Full-Time EU/Remote, and Freelance mobile projects.",
     url: 'https://alirahimi.dev',
     siteName: 'Ali Rahimi Portfolio',
     locale: 'en_US',
     type: 'website',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'Ali Rahimi — Android & Kotlin Multiplatform Software Engineer',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Ali Rahimi - Android Software Engineer | Kotlin, Jetpack Compose & KMP",
-    description: "Professional portfolio of Ali Rahimi, an Android Software Engineer specializing in Kotlin, Jetpack Compose, and modular Android architecture.",
+    title: "Ali Rahimi - Android & KMP Software Engineer | Kotlin, Jetpack Compose & Cloud",
+    description: "Android & KMP Software Engineer (4+ years, ~5M fintech scale). Available for Alternance (EPITECH MSc Cloud), Full-Time, and Freelance mobile projects.",
+    images: ['/og-image.png'],
   },
   robots: {
     index: true,

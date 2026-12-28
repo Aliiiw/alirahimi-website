@@ -30,29 +30,31 @@ describe('RootLayout', () => {
 
   describe('SEO Metadata', () => {
     it('has correct title', () => {
-      expect(metadata.title).toBe('Ali Rahimi - Android Software Engineer | Kotlin, Jetpack Compose & KMP')
+      expect(metadata.title).toBe('Ali Rahimi - Android & KMP Software Engineer | Kotlin, Jetpack Compose & Cloud')
     })
 
     it('has correct description', () => {
-      expect(metadata.description).toBe('Professional portfolio of Ali Rahimi, an Android Software Engineer specializing in Kotlin, Jetpack Compose, Kotlin Multiplatform, Clean Architecture, legacy modernization, and reliable production Android apps.')
+      expect(metadata.description).toBe('Portfolio of Ali Rahimi, Android & Kotlin Multiplatform (KMP) Software Engineer (4+ years, ~5M fintech scale, 0 to Google Play in 4 months) & EPITECH Strasbourg M.Sc. Cloud student — available for Alternance, Full-Time, and Freelance projects.')
     })
 
     it('has correct keywords', () => {
-      expect(metadata.keywords).toBe('Ali Rahimi, Android Software Engineer, Android Developer, Kotlin, Jetpack Compose, Kotlin Multiplatform, KMP, Compose Multiplatform, Clean Architecture, Modular Architecture, MVVM, MVI, Mobile Apps, France')
+      expect(metadata.keywords).toBe('Ali Rahimi, Android Software Engineer, Android Developer, Kotlin, Jetpack Compose, Kotlin Multiplatform, KMP, Compose Multiplatform, Clean Architecture, MVVM, MVI, Ktor, FastAPI, Docker, Kubernetes, EPITECH Strasbourg, Alternance, Freelance Mobile, France')
     })
 
     it('has Open Graph metadata', () => {
       expect(metadata.openGraph).toBeDefined()
-      expect(metadata.openGraph?.title).toBe('Ali Rahimi - Android Software Engineer | Kotlin, Jetpack Compose & KMP')
-      expect(metadata.openGraph?.description).toContain('Android Software Engineer')
+      expect(metadata.openGraph?.title).toBe('Ali Rahimi - Android & KMP Software Engineer | Kotlin, Jetpack Compose & Cloud')
+      expect(metadata.openGraph?.description).toContain('Android & KMP Software Engineer')
       expect(metadata.openGraph?.url).toBe('https://alirahimi.dev')
       expect(metadata.openGraph?.siteName).toBe('Ali Rahimi Portfolio')
+      expect(metadata.openGraph?.images).toBeDefined()
     })
 
     it('has Twitter Card metadata', () => {
       expect(metadata.twitter).toBeDefined()
-      expect(metadata.twitter?.title).toBe('Ali Rahimi - Android Software Engineer | Kotlin, Jetpack Compose & KMP')
-      expect(metadata.twitter?.description).toContain('Android Software Engineer')
+      expect(metadata.twitter?.title).toBe('Ali Rahimi - Android & KMP Software Engineer | Kotlin, Jetpack Compose & Cloud')
+      expect(metadata.twitter?.description).toContain('Android & KMP Software Engineer')
+      expect(metadata.twitter?.images).toEqual(['/og-image.png'])
     })
 
     it('has canonical URL configuration', () => {

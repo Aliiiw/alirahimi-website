@@ -19,9 +19,9 @@ export interface HeroContent {
 
 export const heroContent: HeroContent = {
     name: "Ali Rahimi",
-    title: "Android Software Engineer | Kotlin, Jetpack Compose & KMP",
-    description: "Android Software Engineer with 4+ years of experience building and modernizing production mobile applications across high-scale fintech (~5M users) and consumer e-commerce. Proven track record migrating legacy codebases to modern architectures, stabilizing high-traffic apps, and owning products from initial architecture to Google Play launch.",
-    location: "Based in France • Open to relocation • Available full-time",
+    title: "Android & KMP Software Engineer | Kotlin, Jetpack Compose & Clean Arch",
+    description: "Android & Kotlin Multiplatform (KMP) Software Engineer with 4+ years of production experience building and modernizing mobile apps across high-scale fintech (~5M users), cross-border e-commerce (0 to Google Play in 4 months), and enterprise logistics (300K+ users). Currently pursuing an M.Sc. in Computer Science at EPITECH Strasbourg (Cloud Specialization, RNCP 7) — available immediately for Alternance in France, Full-Time EU/Remote roles, and contract/freelance mobile delivery.",
+    location: "Strasbourg, France • Alternance (EPITECH MSc Cloud) · Full-Time · Freelance",
     avatarAlt: "Ali Rahimi profile picture",
     ctaButtons: [
         {
@@ -38,8 +38,15 @@ export const heroContent: HeroContent = {
             size: "lg"
         },
         {
-            text: "Download CV",
+            text: "CV (EN)",
             link: "/AliRahimiCV.pdf",
+            variant: "outline",
+            size: "lg",
+            icon: "download"
+        },
+        {
+            text: "CV Alternance (FR)",
+            link: "/AliRahimiCV_Alternance_FR.pdf",
             variant: "outline",
             size: "lg",
             icon: "download"

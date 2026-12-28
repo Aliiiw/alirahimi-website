@@ -70,7 +70,7 @@ export function HeroSection({
               alt={avatarAlt}
               width={128}
               height={128}
-              className="w-32 h-32 rounded-full object-contain bg-white border-4 border-accent"
+              className="w-32 h-32 rounded-full object-cover border-4 border-accent shadow-md"
               priority
             />
           </motion.div>
@@ -145,7 +145,7 @@ export function HeroSection({
         </motion.div>
 
         <motion.div 
-          className="flex flex-col sm:flex-row gap-4 justify-center items-center"
+          className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center items-center"
           initial={{ opacity: 0 }}
           animate={{ opacity: (titleTypewriterComplete || !name) ? 1 : 0 }}
           transition={{ duration: 0.5, delay: buttonDelay }}

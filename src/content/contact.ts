@@ -1,13 +1,13 @@
 export const contactContent = {
-    status: "Open to Android opportunities",
-    location: "Based in France • Open to relocation • Available full-time",
+    status: "Open to Alternance, CDI & Projects",
+    location: "Strasbourg, France • Mobile across France & Remote (EU)",
     email: "aliirahimioriginal@gmail.com",
     phone: "+33 6 63 25 76 43",
     linkedinUrl: "https://www.linkedin.com/in/alii-rahimi/",
     githubUrl: "https://github.com/Aliiiw",
     responseTime: "Usually within 24 hours",
-    availabilityType: "Full-time Android / KMP engineering roles, remote or relocation",
+    availabilityType: "Alternance in France (EPITECH MSc Cloud · 4–6w company / 2w training, immediate until Sep 2028) · Full-Time Android/KMP (France & EU) · Freelance & Contract (0 to Play Store, KMP, Legacy Modernization)",
     sectionTitle: "Let's Work Together",
-    sectionSubtitle: "Available for mobile engineering teams building reliable Android products for fintech and consumer-facing users",
+    sectionSubtitle: "Available immediately for Alternance in France, Full-Time Android & KMP teams, or end-to-end freelance mobile delivery",
     contactInfoTitle: "Contact Information"
 };

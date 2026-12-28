@@ -75,6 +75,12 @@ export const projectsContent: ProjectsContent = {
             githubUrl: "https://github.com/Aliiiw/Digikala-clone"
         },
         {
+            title: "Animation App (Full-Stack Kotlin & Ktor)",
+            description: "Full-stack Kotlin mobile application pairing a Jetpack Compose Android client with a custom Ktor REST backend, Clean Architecture, Dagger Hilt, DataStore, Kotlinx Serialization, and automated unit tests.",
+            technologies: ["Kotlin", "Jetpack Compose", "Ktor", "Clean Architecture", "Hilt"],
+            githubUrl: "https://github.com/Aliiiw/Animation-App"
+        },
+        {
             title: "NutriFlow AI — Multi-Agent Diet Concierge",
             description: "Google × Kaggle AI Agents Intensive capstone. Collaborating Dietitian, Chef, and Safety agents generate allergen-safe weekly meal plans from a user's profile and fridge ingredients, recalculating macros in real time. Uses a custom MCP server for recipe and nutrient tools and a deterministic security guardrail.",
             technologies: ["Python", "Google ADK", "MCP", "FastAPI", "Multi-Agent"],

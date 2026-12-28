@@ -76,12 +76,12 @@ export function TechnicalExpertise({ categories }: TechnicalExpertiseProps) {
                         <div 
                           className="font-sans text-sm font-medium text-[#24292f] dark:text-[#f0f6fc] cursor-pointer"
                           data-testid="skill-name"
-                          title={skill.years ? `${skill.years} years of experience` : undefined}
+                          title={skill.years ? `${skill.years} ${skill.years === 1 ? 'year' : 'years'} of experience` : undefined}
                         >
                           {skill.name}
                           {skill.years && (
                             <span className="ml-2 text-xs text-[#656d76] dark:text-[#8b949e] opacity-0 group-hover:opacity-100 transition-opacity duration-200">
-                              ({skill.years} years)
+                              ({skill.years} {skill.years === 1 ? 'year' : 'years'})
                             </span>
                           )}
                         </div>

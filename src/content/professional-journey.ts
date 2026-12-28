@@ -25,13 +25,13 @@ export const professionalMilestones: ProfessionalMilestone[] = [
   },
   {
     id: "2",
-    date: "Oct 2026 – Present",
-    role: "M.Sc. in Computer Science",
-    company: "EPITECH",
+    date: "Oct 2026 – Sep 2028",
+    role: "M.Sc. in Computer Science (RNCP Level 7 · Cloud)",
+    company: "EPITECH Strasbourg",
     description:
-      "Master of Science in Computer Science at EPITECH Strasbourg, France, with a Cloud specialization.",
+      "Master of Science in Computer Science at EPITECH Strasbourg, France — Cloud Specialization (Promo 2028). Alternance rhythm: 4–6 weeks in company / 2 weeks in training.",
     achievement:
-      "Studying while remaining available for full-time Android and mobile engineering roles.",
+      "Available immediately for Alternance in France (through Sep 2028), Full-Time EU/Remote roles, and contract mobile projects.",
   },
   {
     id: "3",
