@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect x="24" y="6" width="16" height="12" rx="3" fill="#58a6ff"/>
-  <rect x="8" y="46" width="16" height="12" rx="3" fill="#0969da"/>
-  <rect x="24" y="46" width="16" height="12" rx="3" fill="#0969da"/>
-  <rect x="40" y="46" width="16" height="12" rx="3" fill="#0969da"/>
-  <path d="M32 18v12M16 46V34h32v12M32 30v16" stroke="#24292f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect x="10.5" y="3.5" width="11" height="7" rx="2" fill="#3B82F6" fill-opacity="0.25" stroke="#60A5FA" stroke-width="1.8"/>
+  <rect x="3" y="21.5" width="7.5" height="7" rx="2" fill="#6366F1" fill-opacity="0.25" stroke="#818CF8" stroke-width="1.8"/>
+  <rect x="12.25" y="21.5" width="7.5" height="7" rx="2" fill="#3B82F6" fill-opacity="0.25" stroke="#60A5FA" stroke-width="1.8"/>
+  <rect x="21.5" y="21.5" width="7.5" height="7" rx="2" fill="#06B6D4" fill-opacity="0.25" stroke="#22D3EE" stroke-width="1.8"/>
+  <path d="M16 10.5v5.5M6.75 21.5v-5.5h18.5v5.5M16 16v5.5" stroke="#93C5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

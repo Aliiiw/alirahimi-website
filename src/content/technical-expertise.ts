@@ -50,10 +50,10 @@ export const technicalExpertiseContent: TechnicalExpertiseContent = {
         { name: "MVVM", proficiency: 85, years: 4, icon: "architecture" },
         { name: "MVI", proficiency: 80, years: 3, icon: "architecture" },
         { name: "MVP (Legacy Modernization)", proficiency: 75, years: 3, icon: "architecture" },
-        { name: "Modularization / Multi-module", proficiency: 80, years: 3, icon: "architecture" },
+        { name: "Modularization / Multi-module", proficiency: 80, years: 3, icon: "modular" },
         { name: "Hilt", proficiency: 80, years: 3, icon: "android" },
         { name: "Koin", proficiency: 80, years: 3, icon: "kotlin" },
-        { name: "Dependency Injection", proficiency: 80, years: 3, icon: "architecture" },
+        { name: "Dependency Injection", proficiency: 80, years: 3, icon: "di" },
       ],
     },
 
@@ -71,7 +71,7 @@ export const technicalExpertiseContent: TechnicalExpertiseContent = {
         { name: "SQLDelight", proficiency: 70, years: 1, icon: "sqlite" },
         { name: "Paging 3", proficiency: 80, years: 3, icon: "android" },
         { name: "Kotlinx Serialization / Gson / Moshi", proficiency: 80, years: 4, icon: "json-schema" },
-        { name: "Offline-first Architecture", proficiency: 80, years: 3, icon: "architecture" },
+        { name: "Offline-first Architecture", proficiency: 80, years: 3, icon: "offline" },
       ],
     },
 
